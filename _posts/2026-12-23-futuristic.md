@@ -1,7 +1,7 @@
 ---
 layout: post
 title: How about a bit futuristic?
-date: 2026-12-23 10:00:00
+date: 2026-12-23 00:00:00 
 ---
 看了过多only murders in the building 单元季的形式让我第一次季与季之间没有binge watching。然后非常俗套的：剧里辛辣真实加上些许善良的new yorker成了我的精神老乡。但我其实不太想真的去纽约。看景不如听景吧。反正不管怎样都会被解读成曲解本地人。screw it
 

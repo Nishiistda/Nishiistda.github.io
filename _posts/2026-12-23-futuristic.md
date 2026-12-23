@@ -1,4 +1,3 @@
-markdown
 ---
 layout: post
 title: How about a bit futuristic?
